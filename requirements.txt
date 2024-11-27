@@ -1,0 +1,5 @@
+tensorflow
+pillow
+opencv-python
+picamera2
+RPi.GPIO

@@ -79,11 +79,11 @@ try:
         distance = measure_distance()
         print(f"Distance: {distance} cm")
 
-        if distance < 20:
+        if distance < 10:
             motor_clockwise()
-            time.sleep(2)  # Rotate clockwise for 2 seconds
+            time.sleep(4)  # Rotate clockwise for 2 seconds
             motor_anticlockwise()
-            time.sleep(2)  # Rotate counter-clockwise for 2 seconds
+            time.sleep(4)  # Rotate counter-clockwise for 2 seconds
             stop_motor()
         else:
             stop_motor()
